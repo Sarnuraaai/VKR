@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://эковектор35.рф/sitemap.xml
